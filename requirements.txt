@@ -1,2 +1,2 @@
-pgcli==4.7.1
+pgcli==4.8.1
 psycopg[binary,pool]==3.3.10
